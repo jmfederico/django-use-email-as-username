@@ -7,7 +7,7 @@ dependencies = [
     "django>=5.2",
 ]
 name = "django-use-email-as-username"
-version = "1.5.0.dev0"
+version = "1.5.0"
 description = "A Django app to use email as username for user authentication."
 readme = "README.rst"
 keywords = [
