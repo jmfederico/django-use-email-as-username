@@ -3,6 +3,15 @@
 History
 -------
 
+1.5.0
+++++++++++++++++++
+
+* Drop support for Python 3.8, 3.9, and 3.10
+* Drop support for Django 3.2, 4.0, 4.1, 4.2, 5.0, and 5.1
+* Add tests for Python 3.14 and 3.15
+* Add tests for Django 6.0 and 6.1
+* Fix the Django 5.2 test env, which was installing Django 5.1
+
 1.4.0
 ++++++++++++++++++
 

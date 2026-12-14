@@ -9,32 +9,33 @@ concurrency:
 
 jobs:
   test:
-    name: test with ${{ matrix.py }} on ${{ matrix.os }}
+    name: test with Python ${{ matrix.py }} on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         py:
+          - "3.15"
+          - "3.14"
           - "3.13"
           - "3.12"
           - "3.11"
-          - "3.10"
-          - "3.9"
-          - "3.8"
         os:
-          - ubuntu-22.04
+          - ubuntu-24.04
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Setup python for test ${{ matrix.py }}
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.py }}
       - name: Install tox
-        run: python -m pip install tox-gh>=1.2
+        run: python -m pip install 'tox-gh>=1.2'
       - name: Setup test suite
         run: tox -vv --notest
       - name: Run test suite
         run: tox --skip-pkg-install
-      - uses: codecov/codecov-action@v3
+      - uses: codecov/codecov-action@v7
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}

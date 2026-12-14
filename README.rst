@@ -29,6 +29,16 @@ Django use Email as Username
 A Django app to use email as username for user authentication.
 
 
+Compatibility
+-------------
+
+Tested against the Django and Python releases that are still supported:
+
+* Django 5.2 on Python 3.11, 3.12, 3.13, and 3.14
+* Django 6.0 on Python 3.12, 3.13, and 3.14
+* Django 6.1 on Python 3.12, 3.13, 3.14, and 3.15
+
+
 Features
 --------
 

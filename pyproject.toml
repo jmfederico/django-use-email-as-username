@@ -2,9 +2,9 @@
 authors = [
     {name = "Federico Jaramillo Martinez", email = "federicojaramillom@gmail.com"},
 ]
-requires-python = ">=3.7"
+requires-python = ">=3.11"
 dependencies = [
-    "django",
+    "django>=5.2",
 ]
 name = "django-use-email-as-username"
 version = "1.5.0.dev0"
@@ -19,15 +19,17 @@ keywords = [
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Framework :: Django",
-    "Framework :: Django :: 3.2",
-    "Framework :: Django :: 4.0",
-    "Framework :: Django :: 4.1",
-    "Framework :: Django :: 4.2",
-    "Framework :: Django :: 5.0",
-    "Framework :: Django :: 5.1",
     "Framework :: Django :: 5.2",
+    "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
     "Intended Audience :: Developers",
     "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 license = {text = "BSD-3-Clause"}
 
